@@ -5,8 +5,8 @@ cd ImperatorToCK3
 git submodule update --init --recursive
 ```
 
-# Install the required version of the .NET Core SDK
-Download the SDK (not just the Runtime) from here: https://dotnet.microsoft.com/en-us/download/dotnet/9.0
+# Install the required version of the .NET SDK
+Download the .NET SDK (not just the Runtime) from here: https://dotnet.microsoft.com/en-us/download/dotnet/9.0
 
 # Build the converter frontend and converter backend
 ```
