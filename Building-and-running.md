@@ -6,7 +6,7 @@ git submodule update --init --recursive
 ```
 
 # Install the required version of the .NET SDK
-Download the .NET SDK (not just the Runtime) from here: https://dotnet.microsoft.com/en-us/download/dotnet/9.0
+Download the .NET SDK (not just the Runtime) from here: https://dotnet.microsoft.com/en-us/download/dotnet/10.0
 
 # Build the converter frontend and converter backend
 ```
